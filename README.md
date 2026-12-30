@@ -2,7 +2,7 @@
 
 ## Hollow Signal
 
-A self-contained sci-fi survival-horror game. Guide adult field medic Amy through the Orpheus research wing, collect three stabilizer ampoules, and reach the airlock while avoiding the creatures. Parasite load increases Amy's containment-suit silhouette and can be reduced with stabilizers.
+A self-contained sci-fi survival-horror game. Guide adult field medic Amy through the Orpheus research wing, collect three stabilizer ampoules, and reach the airlock while avoiding the creatures. Facehugger attacks add alien organisms to Amy's containment load, visibly expanding her reinforced abdominal suit silhouette; stabilizers reduce the load.
 
 - **Move:** WASD or arrow keys
 - **Sprint:** Shift
