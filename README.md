@@ -1,5 +1,16 @@
 # PlayGround
 
+## Hollow Signal
+
+A self-contained sci-fi survival-horror game. Guide adult field medic Amy through the Orpheus research wing, collect three stabilizer ampoules, and reach the airlock while avoiding the creatures. Parasite load increases Amy's containment-suit silhouette and can be reduced with stabilizers.
+
+- **Move:** WASD or arrow keys
+- **Sprint:** Shift
+- **Pause:** P or Escape
+- **Touch:** on-screen directional pad on mobile
+
+Open `index.html` in a browser or serve the project directory with any static file server.
+
 <!-- omgithub:readme:start -->
 ## 🚀 Build, play, and remix with OMGithub
 
